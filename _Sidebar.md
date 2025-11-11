@@ -7,7 +7,7 @@
 - [🏠 Home](https://github.com/SupGamerNL/Blood-n-Meat/wiki)
 - [⚙️ Getting Started](https://github.com/SupGamerNL/Blood-n-Meat/wiki/2.-Getting-Started)
 - [💉 Blood & Flesh Systems](https://github.com/SupGamerNL/Blood-n-Meat/wiki/3.-Blood-&-Flesh-Systems)
-- [🧠 Tech & Magic Corruption](https://github.com/SupGamerNL/Blood-n-Meat/wiki/4.-Techno-Magic-&-Corruption)
+- [🧠 Tech & Magic Corruption](https://github.com/SupGamerNL/Blood-n-Meat/wiki/4.-Tech-&-Magic-Corruption)
 - [🏗️ Machines & Devices](https://github.com/SupGamerNL/Blood-n-Meat/wiki/5.Machines-&-Devices)
 - [🍖 Food & Cooking](https://github.com/SupGamerNL/Blood-n-Meat/wiki/6.-Food-&-Cooking)
 - [🔮 Abilities & Enhancements](https://github.com/SupGamerNL/Blood-n-Meat/wiki/7.-Abilities-&-Enhancements)
