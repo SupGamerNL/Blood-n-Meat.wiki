@@ -22,5 +22,5 @@ Your goal: ascend into the **Techno-Magic Realm**, a bleeding edge between steam
 ## 🌍 Explore
 - [Getting Started](https://github.com/SupGamerNL/Blood-n-Meat/wiki/2.-Getting-Started)  
 - [Blood & Flesh Systems](https://github.com/SupGamerNL/Blood-n-Meat/wiki/3.-Blood-&-Flesh-Systems)  
-- [Techno-Magic & Corruption](https://github.com/SupGamerNL/Blood-n-Meat/wiki/4.-Techno%E2%80%90Magic-&-Corruption)  
-- [The Bloodrealm Dimension](https://github.com/SupGamerNL/Blood-n-Meat/wiki/5.-The-Bloodrealm)  
+- [Machines & Devices](https://github.com/SupGamerNL/Blood-n-Meat/wiki/5.Machines-&-Devices)  
+- [The Bloodrealm Dimension](https://github.com/SupGamerNL/Blood-n-Meat/wiki/8.-The-Bloodrealm)  
